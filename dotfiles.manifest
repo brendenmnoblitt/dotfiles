@@ -1,0 +1,6 @@
+# source -> destination inside this repo
+~/.zshrc -> zsh/.zshrc
+~/.config/starship.toml -> starship/starship.toml
+~/.gitconfig -> git/.gitconfig
+~/.vscode-server/data/Machine/settings.json -> vscode/settings.wsl.json
+// ~/.vscode-server/extensions/extensions.json -> vscode/extensions.wsl.json

@@ -1,0 +1,7 @@
+[user]
+	name = brendenmnoblitt
+	email = bnoblitt99@gmail.com
+[init]
+	defaultBranch = main
+[core]
+	editor = code --wait
